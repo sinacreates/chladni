@@ -1,8 +1,10 @@
 # Chladni
 
-Sing, hum or play music, and watch sand find the shape of the sound.
+**Hum a note and watch it draw itself in sand.**
 
-**[Try it in your browser](https://tjseen.github.io/chladni/)**
+Sing, speak or play music, and thousands of grains gather into the hidden shape of the sound.
+
+**[Try it in your browser](https://sinacreates.github.io/chladni/)**
 
 ![Sand settling into a Chladni figure](screenshots/sand.png)
 
@@ -29,4 +31,4 @@ bash mac/build.sh
 ```
 
 ## Usage
-© 2026 TJseen. Free to run for your own personal use. Please don't sell or republish it.
+© 2026 sinacreates. Free to run for your own personal use. Please don't sell or republish it.

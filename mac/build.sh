@@ -21,7 +21,7 @@ cat > "$B/Contents/Info.plist" <<'PL'
 <plist version="1.0"><dict>
 <key>CFBundleName</key><string>Chladni</string>
 <key>CFBundleExecutable</key><string>Chladni</string>
-<key>CFBundleIdentifier</key><string>io.github.tjseen.chladni</string>
+<key>CFBundleIdentifier</key><string>io.github.sinacreates.chladni</string>
 <key>CFBundleIconFile</key><string>AppIcon</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleShortVersionString</key><string>1.0</string>
