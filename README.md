@@ -30,5 +30,9 @@ To build the Mac app (macOS 12 or later, with Apple's Command Line Tools):
 bash mac/build.sh
 ```
 
+## Like it? Give it a star ⭐
+
+If you had fun with this or it saved you some time, please consider starring it.
+
 ## Usage
 © 2026 sinacreates. Free to run for your own personal use. Please don't sell or republish it.
